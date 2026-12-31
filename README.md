@@ -14,11 +14,12 @@ TOH-Kで起きたバグは本家や他MODには報告しないでまずはkに�
 
 機能面などを開発者にDMで聞くのは超大迷惑なので基本おやめください。<br>
 
-[本家TOHまたはTOH-Kはこちら](https://github.com/tukasa0001/TownOfHost) (https://github.com/KYMario/TownOfHost-K) <br>
+[本家TOHはこちら](https://github.com/tukasa0001/TownOfHost)<br>
+
+[分岐元TOH-Kはこちら](https://github.com/KYMario/TownOfHost-K)<br>
 
 
-## [Wiki](https://github.com/KYMario/TownOfHost-K/wiki)もあるよ!
-
+## [Wiki]はもうすぐできるよ！
 ## リリース
 AmongUsバージョン : **19.0.0**~<br>
 
@@ -52,16 +53,16 @@ AmongUsバージョン : **19.0.0**~<br>
 **禁止されない行為**
 > [**Note**]
 > - Discordや村のオープンチャットで非公開ルームのコードを伝え身内間でMod部屋を開催
-> - Town Of Host-Kのマッチメイキングでの募集
+> - Town Of Host-K-Exのマッチメイキングでの募集
 > - Youtubeなどの配信サイトで上記の禁止行為に該当しない参加型/身内村配信<br>
 
 =>　要するに**Modだと認知していない野良のプレイヤーが交わる可能性がある**とアウトです。<br>
 <br>
 勧誘部屋に遭遇した場合は勧誘先に無闇に参加せずまずは開発者にお知らせください。厳正に対処いたします。<br>
 
-## TOH-Kでの処罰、利用不可について
+## TOH-K-Exでの処罰、利用不可について
 v.5.1.61.1以降より[SuperNewRoles](https://github.com/SuperNewRoles/SuperNewRoles/)様等一部のModに搭載されていた<br>
-ブラックリストをTown Of Host-Kでも適応するようにいたしました。<br>
+ブラックリストをTown Of Host-K-Exでも適応するようにいたしました。<br>
 
 > [!note]
 > - 【処罰に値する利用方法】
@@ -76,7 +77,7 @@ v.5.1.61.1以降より[SuperNewRoles](https://github.com/SuperNewRoles/SuperNewR
 -----------------------------------------------
 
 **【絶対に読むんだ】**<br>
-Town Of Host-Kの利用をもって"処罰に値する利用方法"内で記載されている<br>
+Town Of Host-K-Exの利用をもって"処罰に値する利用方法"内で記載されている<br>
 行動をしないと誓い,<br>
 処罰に値する利用を行った場合はいかなる場合でも処罰を受け入れるものとします。<br>
 
@@ -89,20 +90,19 @@ Modが使えなくなるよ!<br>
 その処罰に値する利用方法をしないよ！！<br>
 ってことです。
 
-## TownOfHost-Kってなんだい?
+## TownOfHost-K-Exってなんだい?
 他のAmongUsのModとはまた一味違った、斬新で独特な機能や役職が多いModです。<br>
 
 HostModなので部屋主のみModを導入すれば、<br>
 参加者はModを導入する必要もカスタムサーバー追加等の面倒な手間なしで<br>
 導入者が部屋を建て、その部屋に入ることでTownOfHost-Kを遊ぶことができます！<br>
 
-詳しい仕様などは[Wiki](https://github.com/KYMario/TownOfHost-K/wiki)やゲーム内確認できます<br>
+詳しい仕様などはゲーム内確認できます<br>
 
 ## 役職について
-かなりの数があるので[Wiki](https://github.com/KYMario/TownOfHost-K/wiki)をご確認ください。
-
+もうまもなくwikiができるのでお待ちください。
 ## 機能,モードについて
-
+wikiまたはゲーム内で参照してください。
 <details>
 
 <summary>モード</summary>
@@ -121,37 +121,12 @@ HostModなので部屋主のみModを導入すれば、<br>
 > - 棒読みちゃんを起動してる時のみ読み上げ設定をONにしてください (自動でOFFになります)
 > - [TOHK_DATA\options.txt](#オプションファイル)からポートを設定できます。
 
-#### 外部リンク
-　TownOfHost-K<br>
-　　[Twitter(X)](https://x.com/Tohkserver_k)<br>
-
-**TownOfHost-Kの開発者**<br>
-　暇な人 KY/けーわい<br>
-　　[Youtube](https://www.youtube.com/@MTGC_KY)<br>
-　　[Twitter(X)](https://x.com/ky_mario_ky)<br>
-
-　タイガー<br>
-　　[Youtube](https://www.youtube.com/@torataiga-)<br>
-　　[Twitter(X)](https://x.com/TVppJ90s9G2sPkq)<br>
-
-　夜藍<br>
-　　[Youtube](https://www.youtube.com/@Yoran_Furan)<br>
-　　[Twitter(X)](https://x.com/Yoran_FuranOshi)<br>
-
-　ねむa<br>
-　　[Twitter(X)](https://x.com/nemu_adatoomou)<br>
-
-　はろん<br>
-　　[Twitter(X)](https://x.com/HellWeen11)<br>
-
-**TownOfHost-Kのサポーター**<br>
-　りぃりぃ<br>
-　　[Twitter(X)](https://x.com/rixirixi0202)<br>
-
-※本家TownOfHost様の開発者はここでは省略させていただきます
 #### クレジット
 [Town Of Host](https://github.com/tukasa0001/TownOfHost)<br>
-　Fork元の本家です。<br>TownOfHost様にある機能はTownOfHost-Kでも大体実装されています<br>
+　Fork先の本家です。<br>TownOfHost様にある機能はTownOfHost-Kでも大体実装されています<br>
+
+[TownOfHost-K](https://github.com/KYMario/TownOfHost-K)<br>
+  Fork元の本家です。<br>TownOfHost-K v51.14.33以前の役職は実装されています<br>
 
 [Town Of Host_Y](https://github.com/Yumenopai/TownOfHost_Y)<br>
 　会議時の役職表示、会議拡張、ワーカホリック,属性名、一部役職を参考/移植させて頂きました！<br>
@@ -166,7 +141,7 @@ HostModなので部屋主のみModを導入すれば、<br>
 　10.24アプデの対応で参考にさせていただきました！<br>
 
 [SuperNewRoles](https://github.com/ykundesu/SuperNewRoles) <br>
-　天秤、ミーティングシェリフ、トイレファン、イビルギャンブラー、ペンギン、マッドスーサイドを移植/参考<br>
+　天秤、ミーティングシェリフ、トイレファン、イビルギャンブラー、ペンギン、マッドスーサイド、波動砲を移植/参考<br>
 　ブラックリスト等や様々な部分を参考にさせて頂きました！<br>
 
 [TheOtherRoles](https://github.com/TheOtherRolesAU/TheOtherRoles)<br>
