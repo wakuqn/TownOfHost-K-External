@@ -2,8 +2,6 @@
 
 [English version here](https://github.com/KYMario/TownOfHost-K/blob/main/README-EN.md)<br>
 
-[![Discord](./Images/TownOfHostK_readme.png)](https://discord.gg/5DPqH8seFq)
-
 <p align="center"><a href="https://github.com/KYMario/TownOfHost-K/releases/"><img src="https://badgen.net/github/release/KYMario/TownOfHost-K"></a></p>
 
 ## この Mod について
