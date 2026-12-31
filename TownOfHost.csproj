@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
     <GenerateAssemblyFileVersionAttribute>false</GenerateAssemblyFileVersionAttribute>
@@ -6,6 +6,7 @@
     <Description>fork by Town Of Host</Description>
     <Authors>tukasa0001(EmptyBottle), integral0131</Authors>
     <langVersion>preview</langVersion>
+	<AmongUs Condition="'$(AmongUs)' == ''">D:\SteamLibrary\steamapps\common\TOH-K</AmongUs>
     <AssemblyName>TownOfHost-K</AssemblyName>
     <NoWarn>MSB3246</NoWarn>
   </PropertyGroup>
@@ -14,6 +15,10 @@
     <Reference Include="$(AmongUs)\BepInEx\core\*.dll" />
     <Reference Include="$(AmongUs)\BepInEx\interop\*.dll" />
     <EmbeddedResource Include=".\Resources\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+
   </ItemGroup>
     
   <ItemGroup>
@@ -29,6 +34,6 @@
   </ItemGroup>
 
   <Target Name="Copy" AfterTargets="Build" Condition="'$(AmongUs)' != ''">
-    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="$(AmongUs)/BepInEx/plugins/"/>
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="$(AmongUs)/BepInEx/plugins/" />
   </Target>
 </Project>

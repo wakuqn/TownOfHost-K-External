@@ -879,6 +879,8 @@ public enum CustomRoles
     MadChanger,
     MadSuicide,
     MadBetrayer,
+    Hadouho,
+    //TOH-PKo
     Nue,
     MadHacker,
     MadWare,
@@ -1060,6 +1062,7 @@ public enum CustomRoles
     GhostRumour,
     //NeutralGhost
     AsistingAngel,
+    Counter,
 }
 public enum CustomRoleTypes
 {
