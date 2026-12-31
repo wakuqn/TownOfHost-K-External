@@ -2,8 +2,6 @@
 
 [English version here](https://github.com/KYMario/TownOfHost-K/blob/main/README-EN.md)<br>
 
-<p align="center"><a href="https://github.com/KYMario/TownOfHost-K/releases/"><img src="https://badgen.net/github/release/KYMario/TownOfHost-K"></a></p>
-
 ## この Mod について
 
 この Mod は非公式のものであり、この Mod の開発に関して Among Us の開発元である"Innersloth"は一切関与していません。<br>
@@ -16,7 +14,8 @@ TOH-Kで起きたバグは本家や他MODには報告しないでまずはkに�
 
 機能面などを開発者にDMで聞くのは超大迷惑なので基本おやめください。<br>
 
-[本家TOHはこちら](https://github.com/tukasa0001/TownOfHost)<br>
+[本家TOHまたはTOH-Kはこちら](https://github.com/tukasa0001/TownOfHost) (https://github.com/KYMario/TownOfHost-K) <br>
+
 
 ## [Wiki](https://github.com/KYMario/TownOfHost-K/wiki)もあるよ!
 
